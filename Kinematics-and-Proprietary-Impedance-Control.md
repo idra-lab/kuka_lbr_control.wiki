@@ -26,3 +26,9 @@ colcon build --symlink-install
 - Move [`KinematicsControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/KinematicsControl.java) to your Sunrise application package next to `LBRServer.java` (change ip and control frequency as you prefere)
 - Move [`CartesianImpedanceControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/CartesianImpedanceControl.java) to your Sunrise application package next to `LBRServer.java` (change ip, control frequency, stiffnesses and maximum force as you prefere)
 - Synchronize the Java project to update changes to the SmartPAD 
+
+## Kinematics Control
+You can run simple kinematics control solved with CLIK using the following command:
+```
+
+```
