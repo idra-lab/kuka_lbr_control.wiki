@@ -27,8 +27,15 @@ colcon build --symlink-install
 - Move [`CartesianImpedanceControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/CartesianImpedanceControl.java) to your Sunrise application package next to `LBRServer.java` (change ip, control frequency, stiffnesses and maximum force as you prefere)
 - Synchronize the Java project to update changes to the SmartPAD 
 
-## Kinematics Control
+## Kinematics Control with Postural Task
 You can run simple kinematics control solved with CLIK using the following command:
 ```
-ros2 launch
+ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
 ```
+And then run the application `KinematicsControl.java` on the SmartPAD
+
+## Cartesian Impedance Control with Postural Task
+```
+ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
+```
+And then run the application `CartesianImpedanceControl.java` on the SmartPAD
