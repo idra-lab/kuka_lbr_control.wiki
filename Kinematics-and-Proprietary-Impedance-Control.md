@@ -27,20 +27,34 @@ colcon build --symlink-install
 - Move [`CartesianImpedanceControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/CartesianImpedanceControl.java) to your Sunrise application package next to `LBRServer.java` (change ip, control frequency, stiffnesses and maximum force as you prefere)
 - Synchronize the Java project to update changes to the SmartPAD 
 
-## Kinematics Control with Postural Task
+## ⚙ Changing Controller Parameters
+Different parameters like the desired nullspace configuration or maximum instant velocity are described [here](https://github.com/lucabeber/ros2_effort_controller/blob/kuka-prop-ctrl/README.md).  
+The configuration yaml file is located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
+
+## 🚀 Run Controllers
+Before running controllers check that the lbr-stack is set to position command mode:
+```
+...
+
+client_command_mode: position
+
+...
+```
+in the `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_system_config.yaml`
+### Run Kinematics Control with Postural Task
 You can run simple kinematics control solved with CLIK using the following command:
 ```
 ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
 ```
 And then run the application `KinematicsControl.java` on the SmartPAD
-
-## Cartesian Impedance Control with Postural Task
+### Cartesian Impedance Control with Postural Task
+The same command can also be used for Cartesian impedance control
 ```
 ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
 ```
 And then run the application `CartesianImpedanceControl.java` on the SmartPAD
 
-## Tracking a reference trajectory
+## 🧭 Tracking a reference trajectory
 This controller takes a trajectory as input a `PoseStamped` message and tracks it.
 You need to publish a `PoseStamped` message on the `/lbr/target_frame` topic.  
 Some examples trajectories are already implemented [here](https://github.com/Hydran00/controller_evaluation) where tracking performances are also visualized.
