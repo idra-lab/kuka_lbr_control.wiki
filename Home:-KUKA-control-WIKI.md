@@ -11,10 +11,10 @@ Here you can find the documentation on how to achieve **position** and **impedan
 ## Supported Control Modes
 We currently support two control modes for the KUKA robot. Depending on the task you want to achieve, you can choose which version of our controllers to build.
 
-| Option branch| FRI Mode | Controller | Pros | Cons |
+| Option branch| FRI Mode (Input + Control Mode)| Controller | Pros | Cons |
 |-------|------------------|------------|------|------|
-| **1. KUKA Proprietary Impedance Control**<br>[`kuka-prop-ctrl`](https://github.com/lucabeber/ros2_effort_controller/tree/kuka-prop-ctrl)(suggested)| **Joint Position + CartesianImpedanceControlMode** | KUKA’s internal impedance control | ✅ Excellent tracking performance | ❌ No runtime stiffness tuning<br>❌ Cannot add external torque terms |
-| **2. Custom Torque-Based Impedance Control**<br>[`main`](https://github.com/lucabeber/ros2_effort_controller) | **Joint Torque + JointImpedanceControlMode (zero gains)** | Custom impedance (added torque on top of gravity compensation) | ✅ Full control flexibility<br>✅ Variable impedance support<br>✅ Add custom force/torque contributions | ❌ Poor tracking accuracy (up to ~1cm error) due to inaccurate robot dynamics |
+| 1. Kinematics Control and KUKA Proprietary Impedance Control<br>[`kuka-prop-ctrl`](https://github.com/lucabeber/ros2_effort_controller/tree/kuka-prop-ctrl)(suggested)| Joint Position + PositionControlMode/<br>CartesianImpedanceControlMode | KUKA’s internal impedance control | ✅ Excellent tracking performance | ❌ No runtime stiffness tuning<br>❌ Cannot add external torque terms |
+| 2. Custom Torque-Based Impedance Control<br>[`main`](https://github.com/lucabeber/ros2_effort_controller) | Joint Torque + JointImpedanceControlMode<br>(zero gains) | Custom impedance (added torque on top of gravity compensation) | ✅ Full control flexibility<br>✅ Variable impedance support<br>✅ Add custom force/torque contributions | ❌ Poor tracking accuracy (up to ~1cm error) due to inaccurate robot dynamics |
 
 
 ## ⚠️ Important Disclaimer
