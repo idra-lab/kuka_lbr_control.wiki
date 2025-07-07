@@ -1,5 +1,5 @@
 Welcome to the kuka_lbr_control wiki!  
-Here you can find the documentation on how to achieve **position** and **impedance control** for a KUKA LBR iiwa 7, iiwa 14, med 7 and med 14 robots.
+Here you can find the documentation on how to achieve **kinematics** and **impedance control** for a KUKA LBR iiwa 7, iiwa 14, med 7 and med 14 robots.
 
 
 ## Requirements
