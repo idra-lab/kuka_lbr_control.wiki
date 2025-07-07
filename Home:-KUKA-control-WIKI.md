@@ -29,5 +29,5 @@ If you **don’t need variable impedance control or custom torque terms**, we **
 ## 📦 Install
 **To setup the robot for FRI follow the [documentation](https://lbr-stack.readthedocs.io/en/latest/lbr_fri_ros2_stack/lbr_fri_ros2_stack/doc/hardware_setup.html) reported in lbr-stack.**  
 Once you correctly setup FRI and chose which one of the two control modes to use, you can continue to the installations guides:
-- [Installation (KUKA Proprietary Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(KUKA-Proprietary-Impedance-Control))
+- [Installation (Kinematics and KUKA Proprietary Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(KUKA-Control))
 - [Installation (Custom Torque-Based Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(Custom-Torque%E2%80%90Based-Impedance-Control))
