@@ -15,7 +15,7 @@ We currently support two control modes for the KUKA robot. Depending on the task
 | Option branch| FRI Mode (Input + Control Mode)| Controller | Pros | Cons |
 |-------|------------------|------------|------|------|
 | 1. Kinematics Control and KUKA Proprietary Impedance Control<br>[`kuka-prop-ctrl`](https://github.com/lucabeber/ros2_effort_controller/tree/kuka-prop-ctrl)(suggested)| Joint Position + PositionControlMode/<br>CartesianImpedanceControlMode | KUKA’s internal impedance control | ✅ Excellent tracking performance | ❌ No runtime stiffness tuning<br>❌ Cannot add external torque terms |
-| 2. Custom Torque-Based Impedance Control<br>[`main`](https://github.com/lucabeber/ros2_effort_controller) | Joint Torque + JointImpedanceControlMode<br>(zero gains) | Custom impedance (added torque on top of gravity compensation) | ✅ Full control flexibility<br>✅ Gravity compensation </br> Variable impedance support<br>✅ Add custom force/torque contributions | ❌ Poor tracking accuracy (up to ~1cm error) due to inaccurate robot dynamics |
+| 2. Custom Torque Control<br>[`main`](https://github.com/lucabeber/ros2_effort_controller) | Joint Torque + JointImpedanceControlMode<br>(zero gains) | Custom impedance (added torque on top of gravity compensation) | ✅ Full control flexibility<br>✅ Gravity compensation </br> Variable impedance support<br>✅ Add custom force/torque contributions | ❌ Poor tracking accuracy (up to ~1cm error) due to inaccurate robot dynamics |
 
 
 ## ⚠️ Important Disclaimer
