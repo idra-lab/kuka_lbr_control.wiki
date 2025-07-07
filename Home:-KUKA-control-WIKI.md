@@ -28,4 +28,4 @@ If you **don’t need variable impedance control or custom torque terms**, we **
 
 Once you chose, you can continue to the installations guides:
 - [Installation (KUKA Proprietary Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(KUKA-Proprietary-Impedance-Control))
-- [Installation (Custom Torque-Based Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(Custom Torque-Based Impedance Control))
+- [Installation (Custom Torque-Based Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(Custom-Torque%E2%80%90Based-Impedance-Control))
