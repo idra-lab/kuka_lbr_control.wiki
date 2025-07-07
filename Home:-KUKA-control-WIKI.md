@@ -2,7 +2,7 @@ Welcome to the kuka_lbr_control wiki!
 Here you can find the documentation on how to achieve **position** and **impedance control** for a KUKA LBR iiwa 7, iiwa 14, med 7 and med 14 robots.
 
 
-## Requirements:
+## Requirements
 
 - ROS2 [Humble](https://docs.ros.org/en/humble/Installation.html) or [Jazzy](https://docs.ros.org/en/jazzy/Installation.html)
 - ROS2 control: `sudo apt-get install ros-humble-ros2-control # or sudo apt-get install ros-jazzy-ros2-control`
