@@ -30,5 +30,5 @@ colcon build --symlink-install
 ## Kinematics Control
 You can run simple kinematics control solved with CLIK using the following command:
 ```
-
+ros2 launch
 ```
