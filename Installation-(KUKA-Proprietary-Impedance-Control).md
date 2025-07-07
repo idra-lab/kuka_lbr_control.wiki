@@ -1,7 +1,7 @@
 
-## Install
+## 📦 Install
 
-### ROS2 Workspace
+### 🔧 ROS2 Workspace
 Clone this repo inside your ros2 workspace as the `src` folder.  
 This will also clone a fork of the [lbr hardware interface](https://github.com/lbr-stack/lbr_fri_ros2_stack).
 ```
@@ -21,7 +21,7 @@ Build the workspace
 colcon build --symlink-install
 ```
 
-### Java Sunrise Application
+### 🔧 Java Sunrise Application
 - Open the Sunrise project you created following the lbr-stack documentation  
 - Move [`KinematicsControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/KinematicsControl.java) to your Sunrise application package next to `LBRServer.java` (change ip and control frequency as you prefere)
 - Move [`CartesianImpedanceControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/CartesianImpedanceControl.java) to your Sunrise application package next to `LBRServer.java` (change ip, control frequency, stiffnesses and maximum force as you prefere)
