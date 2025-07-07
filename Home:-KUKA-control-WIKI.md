@@ -16,6 +16,7 @@ We currently support two control modes for the KUKA robot. Depending on the task
 | **1. KUKA Proprietary Impedance Control**<br>[`kuka-prop-ctrl`](https://github.com/lucabeber/ros2_effort_controller/tree/kuka-prop-ctrl)(suggested)| **Joint Position + CartesianImpedanceControlMode** | KUKA’s internal impedance control | ✅ Excellent tracking performance | ❌ No runtime stiffness tuning<br>❌ Cannot add external torque terms |
 | **2. Custom Torque-Based Impedance Control**<br>[`main`](https://github.com/lucabeber/ros2_effort_controller) | **Joint Torque + JointImpedanceControlMode (zero gains)** | Custom impedance (added torque on top of gravity compensation) | ✅ Full control flexibility<br>✅ Variable impedance support<br>✅ Add custom force/torque contributions | ❌ Poor tracking accuracy (up to ~1cm error) due to inaccurate robot dynamics |
 
+
 ## ⚠️ Important Disclaimer
 
 The dynamic parameters (e.g., **mass**, **inertias**) defined in the URDF of the `lbr_description` package are **highly inaccurate**.  
