@@ -355,4 +355,5 @@ public class CopiadiCartImp1000_1khz extends RoboticsAPIApplication {
 	}
 }
 ```
- 
+
+- Synchronize the Java project to update changes to the SmartPAD 
