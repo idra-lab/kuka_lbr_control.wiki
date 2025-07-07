@@ -1,3 +1,3 @@
 - [Home](https://github.com/idra-lab/kuka_lbr_control/wiki)  
-- [Kinematics and Proprietary Impedance Control](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(KUKA-Control))
-- [Custom Torque Control](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(Custom-Torque%E2%80%90Based-Impedance-Control))  
+- [Kinematics and Proprietary Impedance Control](https://github.com/idra-lab/kuka_lbr_control/wiki/Kinematics-and-Proprietary-Impedance-Control)
+- [Custom Torque Control](https://github.com/idra-lab/kuka_lbr_control/wiki/Custom-Torque-Control)  
