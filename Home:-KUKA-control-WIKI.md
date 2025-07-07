@@ -26,8 +26,8 @@ To improve this, you can perform **dynamics identification** of the robot. More 
 If you **don’t need variable impedance control or custom torque terms**, we **recommend using the [`kuka-prop-ctrl`](https://github.com/lucabeber/ros2_effort_controller/tree/kuka-prop-ctrl) branch**, which uses KUKA’s **proprietary impedance controller**. This approach provides **high tracking accuracy** by leveraging the robot's internal dynamics model.
 
 Once you chose, you can continue to the installations guides:
-- [Installation (KUKA Proprietary Impedance Control)]()
-- [Installation (Custom Torque-Based Impedance Control)]()
+- [Installation (KUKA Proprietary Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(KUKA-Proprietary-Impedance-Control))
+- [Installation (Custom Torque-Based Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Installation-(Custom Torque-Based Impedance Control))
 
 ### Install
 Follows the instructions reported in the lbr-stack documentation that you can find [here](https://lbr-stack.readthedocs.io/en/latest/lbr_fri_ros2_stack/lbr_fri_ros2_stack/doc/hardware_setup.html). 
