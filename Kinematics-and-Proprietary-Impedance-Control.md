@@ -42,6 +42,7 @@ client_command_mode: position
 ...
 ```
 in the `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_system_config.yaml`
+
 ### Run Kinematics Control with Postural Task
 You can run simple kinematics control solved with CLIK using the following command:
 ```
@@ -49,12 +50,16 @@ ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiw
 ```
 And then run the application `KinematicsControl.java` on the SmartPAD.  
 If you noticed strange noise coming from the actuators, lower the value of `clik_filter_alpha`. This and other parameters are set in the controller parameter file located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
+![benchmark_kinematics](https://github.com/user-attachments/assets/de910c60-c2f8-4d45-9283-09bc340c28cb)
 ### Cartesian Impedance Control with Postural Task
 The same command can also be used for Cartesian impedance control
 ```
 ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
 ```
 And then run the application `CartesianImpedanceControl.java` on the SmartPAD.  
+![benchmark_impedance](https://github.com/user-attachments/assets/5eb8ac43-4813-4ec3-9c62-d478dc7a2070)
+2a)
+In this figure you can see how the robot behaves with external disturbances (experiment from video in the README.md)
 
 ## 🧭 Tracking a reference trajectory
 This controller takes a trajectory as input a `PoseStamped` message and tracks it.
