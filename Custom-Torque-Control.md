@@ -61,12 +61,13 @@ In this case, we are sending a torque to the KUKA's `JointImpedanceControl` to r
 \Lambda
 ```
 
-### Joint Impedance Control with Postural Task
+### Joint Impedance Control
 The joint impedance control can be run with
 ```
 ros2 launch lbr_bringup hardware.launch.py ctrl:=joint_impedance_controller model:=iiwa14 # or iiwa7, med7, med14
 ```
-And then run the application `TorqueControl.java` on the SmartPAD
+And then run the application `TorqueControl.java` on the SmartPAD.
+In this case, we are computing a torque which is proportional to the error between the desired configuration and the actual configuration.
 
 ## References  
 [1] [Dynamic identification of the Kuka LWR robot using motor torques and joint torque sensors data](https://www.sciencedirect.com/science/article/pii/S147466701642937X)  
