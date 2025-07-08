@@ -31,11 +31,11 @@ To better estimate the mass matrix which will be used in the Cartesian impedance
 
 
 ## 🚀 Run Controllers
-Before running controllers check that the lbr-stack is set to position command mode:
+Before running controllers check that the lbr-stack is set to `torque` command mode:
 ```
 ...
 
-client_command_mode: position
+client_command_mode: torque
 
 ...
 ```
