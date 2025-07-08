@@ -14,6 +14,7 @@ git checkout kuka-prop-ctrl
 ```
 Install ros2 dependencies
 ```
+cd <ros2_workspace>/
 rosdep install --from-paths src -i -r -y
 ```
 Build the workspace
