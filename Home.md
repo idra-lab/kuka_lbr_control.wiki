@@ -1,6 +1,6 @@
 # kuka_lbr_control Wiki
 Welcome to the kuka_lbr_control wiki!  
-Here you can find the documentation on how to achieve **kinematics** and **impedance control** for a KUKA LBR iiwa 7, iiwa 14, med 7 and med 14 robots.
+Here you can find the documentation on how to achieve **kinematics** and **impedance control** for a KUKA LBR iiwa 7, iiwa 14, med 7 and med 14 robots. The controllers are implemented according to the [`ros2-control`](https://control.ros.org/rolling/index.html) real-time framework exploiting the state and command interfaces exposed by the [lbr-stack](https://github.com/lbr-stack/lbr_fri_ros2_stack) repository which implements `ros2-control` the hardware interfaces for the lbr robots.
 
 
 ## 📝 Requirements
