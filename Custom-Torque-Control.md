@@ -27,7 +27,7 @@ colcon build --symlink-install
 - Synchronize the Java project to update changes to the SmartPAD 
 
 ## 📈 (Optional) Perform dynamics identification
-To better estimate the mass matrix which will be used in the Cartesian impedance control, it is suggested to perform the identifaction of the dynamics property of each link [1,2,3]
+To better estimate the mass matrix which will be used in the Cartesian impedance control, it is suggested to perform the identifaction of the dynamics property of each link [1,2,3]. When we will be able to perform the identification, we will update the URDFs with correct values and add a guide.
 
 
 ## 🚀 Run Controllers
@@ -39,6 +39,7 @@ client_command_mode: position
 
 ...
 ```
+in the `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_system_config.yaml`
 
 ## References  
 [1] [Dynamic identification of the Kuka LWR robot using motor torques and joint torque sensors data](https://www.sciencedirect.com/science/article/pii/S147466701642937X)  
