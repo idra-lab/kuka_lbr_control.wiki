@@ -21,7 +21,10 @@ Build the workspace
 ```
 colcon build --symlink-install
 ```
-
+Source the workspace
+```
+source install/setup.bash
+```
 ### 🔧 Java Sunrise Application
 - Open the Sunrise project you created following the lbr-stack documentation  
 - Move [`KinematicsControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/KinematicsControl.java) to your Sunrise application package next to `LBRServer.java` (change ip and control frequency as you prefer)
