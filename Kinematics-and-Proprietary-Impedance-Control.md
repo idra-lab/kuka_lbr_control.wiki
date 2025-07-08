@@ -68,7 +68,7 @@ In this figure, you can see how the robot behaves without external disturbances 
 ## 🧭 Tracking a reference trajectory
 This controller takes a trajectory as input a `PoseStamped` message and tracks it.
 You need to publish a `PoseStamped` message on the `/lbr/target_frame` topic.  
-Some examples trajectories are already implemented [here](https://github.com/Hydran00/controller_evaluation) where tracking performances are also visualized.
+Some examples trajectories are already implemented [here](https://github.com/Hydran00/controller_evaluation) where tracking performances are also visualized as the plot showed.
 ```
 git clone git@github.com:Hydran00/controller_evaluation.git
 cd controller_evaluation/
