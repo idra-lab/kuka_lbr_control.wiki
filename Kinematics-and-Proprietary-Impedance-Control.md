@@ -24,9 +24,9 @@ colcon build --symlink-install
 
 ### 🔧 Java Sunrise Application
 - Open the Sunrise project you created following the lbr-stack documentation  
-- Move [`KinematicsControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/KinematicsControl.java) to your Sunrise application package next to `LBRServer.java` (change ip and control frequency as you prefere)
+- Move [`KinematicsControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/KinematicsControl.java) to your Sunrise application package next to `LBRServer.java` (change ip and control frequency as you prefer)
 - Move [`CartesianImpedanceControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/CartesianImpedanceControl.java) to your Sunrise application package next to `LBRServer.java` (change ip, control frequency, stiffnesses and maximum force as you prefere)
-- Synchronize the Java project to update changes to the SmartPAD 
+- Synchronize the Java project to update changes to the SmartPAD.  
 
 ## ⚙ Changing Controller Parameters
 Different parameters like the desired null space configuration or maximum instant velocity are described [here](https://github.com/lucabeber/ros2_effort_controller/blob/kuka-prop-ctrl/README.md).  
@@ -47,13 +47,14 @@ You can run simple kinematics control solved with CLIK using the following comma
 ```
 ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
 ```
-And then run the application `KinematicsControl.java` on the SmartPAD. If you face strange noise coming from the actuators, lower the value of `clik_filter_alpha`. This and other parameters are set in the controller parameter file located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
+And then run the application `KinematicsControl.java` on the SmartPAD.  
+If you noticed strange noise coming from the actuators, lower the value of `clik_filter_alpha`. This and other parameters are set in the controller parameter file located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
 ### Cartesian Impedance Control with Postural Task
 The same command can also be used for Cartesian impedance control
 ```
 ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
 ```
-And then run the application `CartesianImpedanceControl.java` on the SmartPAD
+And then run the application `CartesianImpedanceControl.java` on the SmartPAD.  
 
 ## 🧭 Tracking a reference trajectory
 This controller takes a trajectory as input a `PoseStamped` message and tracks it.
