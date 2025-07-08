@@ -47,7 +47,7 @@ You can run simple kinematics control solved with CLIK using the following comma
 ```
 ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14
 ```
-And then run the application `KinematicsControl.java` on the SmartPAD
+And then run the application `KinematicsControl.java` on the SmartPAD. If you face strange noise coming from the actuators, lower the value of `clik_filter_alpha`. This and other parameters are set in the controller parameter file located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
 ### Cartesian Impedance Control with Postural Task
 The same command can also be used for Cartesian impedance control
 ```
