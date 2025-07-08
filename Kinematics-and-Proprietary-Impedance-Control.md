@@ -29,7 +29,7 @@ colcon build --symlink-install
 - Synchronize the Java project to update changes to the SmartPAD 
 
 ## ⚙ Changing Controller Parameters
-Different parameters like the desired nullspace configuration or maximum instant velocity are described [here](https://github.com/lucabeber/ros2_effort_controller/blob/kuka-prop-ctrl/README.md).  
+Different parameters like the desired null space configuration or maximum instant velocity are described [here](https://github.com/lucabeber/ros2_effort_controller/blob/kuka-prop-ctrl/README.md).  
 The configuration yaml file is located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
 
 ## 🚀 Run Controllers
