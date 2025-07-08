@@ -33,7 +33,7 @@ Different parameters like the desired null space configuration or maximum instan
 The configuration yaml file is located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
 
 ## 🚀 Run Controllers
-Before running controllers check that the lbr-stack is set to position command mode:
+Before running controllers check that the lbr-stack is set to `position` command mode:
 ```
 ...
 
