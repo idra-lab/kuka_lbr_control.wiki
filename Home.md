@@ -38,6 +38,7 @@ If you **don’t need variable impedance control or custom torque terms**, we **
 Then follow the robot manual to **create a tool and a frame** in the Sunrise project.  
 The tool must be named `Tool` and will be used by the prepared `.java` application for controlling the robot locate in the `asset` folder of this repo. This operation must also be performed in the absence of tools to calibrate the robot flange payload.
 After synchronizing the project, you can calibrate the payload in `Load data` -> Select the tool named `Tool` -> `Determining the load data`.
+
 ![Screenshot 2025-07-07 212757 (1)](https://github.com/user-attachments/assets/c2e51b40-de34-48de-b0e2-e63bbd006fcb)
 
 ## 📦 Install
