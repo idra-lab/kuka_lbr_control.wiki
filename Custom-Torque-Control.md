@@ -70,5 +70,5 @@ In this case, we are computing a torque which is proportional to the error betwe
 [1] [Dynamic identification of the Kuka LWR robot using motor torques and joint torque sensors data](https://www.sciencedirect.com/science/article/pii/S147466701642937X)  
 [2] [Dynamic Identification of the KUKA LBR iiwa Robot With Retrieval of Physical Parameters Using Global Optimization](https://ieeexplore.ieee.org/document/9112185)  
 [3] [Identifying the dynamic model used by the KUKA LWR: A reverse engineering approach
-](https://ieeexplore.ieee.org/document/6907033)
+](https://ieeexplore.ieee.org/document/6907033)  
 [4][Double Diagonalization Implementation](https://robotics.stackexchange.com/questions/20716/cartesian-impedance-control-damping-design-double-diagonalization)
