@@ -26,7 +26,7 @@ colcon build --symlink-install
 - Move [`TorqueControl.java`](https://github.com/idra-lab/kuka_lbr_control/blob/main/assets/TorqueControl.java) to your Sunrise application package next to `LBRServer.java` (change ip and control frequency as you prefer)
 - Synchronize the Java project to update changes to the SmartPAD 
 
-## (Optional) Perform dynamics identification
+## 📈 (Optional) Perform dynamics identification
 To better estimate the mass matrix which will be used in the Cartesian impedance control, it is suggested to perform the identifaction of the dynamics property of each link [1,2,3]
 
 
