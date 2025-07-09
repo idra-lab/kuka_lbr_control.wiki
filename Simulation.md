@@ -22,13 +22,38 @@ To do so, you need to update `lbr_stack/lbr_fri_ros2/lbr_description/gazebo/lbr_
 
 ...
 ```
-### Kinematics Control
+### 🚀 Run Kinematics Control
 Follow the following steps to simulate the kinematics control using gazebo:
-- Build the `kuka-prop-ctrl` branch of the controllers repo. If you haven't done it already, do the following:
+- Build the `kuka-prop-ctrl` branch of the controllers repository. If you haven't done it already, do the following:
 ```
 cd <ros2_ws>/src/controllers/
 git checkout kuka-prop-ctrl
 ``` 
+- Run the controller
 ```
 ros2 launch kuka_control gazebo.launch.py ctrl:=kuka_clik_controller
 ```
+
+### 🚀 Cartesian Impedance Control
+Follow the following steps to simulate the kinematics control using gazebo:
+- Build the `main` branch of the controllers repository. If you haven't done it already, do the following:
+```
+cd <ros2_ws>/src/controllers/
+git checkout main
+``` 
+- Run the controller
+```
+ros2 launch kuka_control gazebo.launch.py ctrl:=cartesian_impedance_controller
+``
+
+### 🚀 Joint Impedance Control
+Follow the following steps to simulate the kinematics control using gazebo:
+- Build the `main` branch of the controllers repository. If you haven't done it already, do the following:
+```
+cd <ros2_ws>/src/controllers/
+git checkout main
+``` 
+- Run the controller
+```
+ros2 launch kuka_control gazebo.launch.py ctrl:=joint_impedance_controller
+``
