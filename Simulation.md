@@ -1,5 +1,5 @@
 ## 📟 Gazebo simulation
-Gazebo is able to simulate both position and effort control of robot arms. Both modality can be simulated with our controllers.
+Gazebo is able to simulate both **position** and **effort** control of robot arms. Both modality can be simulated with our controllers.
 For kinematics control (joint configuration control) the first control mode is used since our CLIK controller claims the position command interfaces, while for effort control you need to use the second that controls directly the joint torques. Refer to the Wiki [home page](https://github.com/idra-lab/kuka_lbr_control/wiki) for clarifications on the two modalities. 
 
 ## Setup
@@ -13,7 +13,7 @@ To do so, you need to update `lbr_stack/lbr_fri_ros2/lbr_description/gazebo/lbr_
 <gazebo>
     <plugin name="gz_ros2_control::GazeboSimROS2ControlPlugin"
         filename="gz_ros2_control-system">
-        <parameters>$(find kuka_control)/config/controllers.yaml</parameters>
+        <parameters>$(find kuka_control)/config/gazebo_controllers.yaml</parameters>
         <ros>
             <namespace>/${robot_name}</namespace>
         </ros>
@@ -21,4 +21,14 @@ To do so, you need to update `lbr_stack/lbr_fri_ros2/lbr_description/gazebo/lbr_
 </gazebo>
 
 ...
+```
+### Kinematics Control
+Follow the following steps to simulate the kinematics control using gazebo:
+- Build the `kuka-prop-ctrl` branch of the controllers repo. If you haven't done it already, do the following:
+```
+cd <ros2_ws>/src/controllers/
+git checkout kuka-prop-ctrl
+``` 
+```
+ros2 launch kuka_control gazebo.launch.py ctrl:=kuka_clik_controller
 ```
