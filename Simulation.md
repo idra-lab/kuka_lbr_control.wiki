@@ -33,27 +33,46 @@ git checkout kuka-prop-ctrl
 ```
 ros2 launch kuka_control gazebo.launch.py ctrl:=kuka_clik_controller
 ```
-
+## Torque controllers setup
+Due to the [reported issue](https://github.com/ros-controls/gz_ros2_control/issues/182), it is not currently possible to load multiple command interfaces in gazebo, therefore in the lbr-stack repo the torque control mode is disabled for simulation. Therefore, we need to disable position control and enable effort control. You can do it by editing `lbr-stack/lbr_fri_ros2/lbr_description/ros2_control/lbr_syste_interface.xacro` and replacing:
+```
+<command_interface name="position">
+    <param name="min">${min_position}</param>
+    <param name="max">${max_position}</param>
+</command_interface>
+<!-- only single command interface, refer
+https://github.com/ros-controls/gz_ros2_control/issues/182 -->
+<xacro:unless value="${mode == 'gazebo'}">
+    <command_interface name="effort">
+        <param name="min">-${max_torque}</param>
+        <param name="max"> ${max_torque}</param>
+    </command_interface>
+</xacro:unless>
+```
+with this
+```
+<command_interface name="effort">
+    <param name="min">-${max_torque}</param>
+    <param name="max"> ${max_torque}</param>
+</command_interface>
+```
 ### 🚀 Cartesian Impedance Control
 Follow the following steps to simulate the kinematics control using gazebo:
 - Build the `main` branch of the controllers repository. If you haven't done it already, do the following:
 ```
 cd <ros2_ws>/src/controllers/
 git checkout main
+cd ../..
+colcon build --symlink-install
 ``` 
 - Run the controller
 ```
 ros2 launch kuka_control gazebo.launch.py ctrl:=cartesian_impedance_controller
-``
+```
 
 ### 🚀 Joint Impedance Control
-Follow the following steps to simulate the kinematics control using gazebo:
-- Build the `main` branch of the controllers repository. If you haven't done it already, do the following:
-```
-cd <ros2_ws>/src/controllers/
-git checkout main
-``` 
-- Run the controller
+- Follow the just mentioned step to build the correct control branch version
+- Run the controller  
 ```
 ros2 launch kuka_control gazebo.launch.py ctrl:=joint_impedance_controller
-``
+```
