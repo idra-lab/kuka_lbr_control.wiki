@@ -49,7 +49,7 @@ in the `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_system_con
 ### Run Kinematics Control with Postural Task
 You can run simple kinematics control solved with CLIK using the following command:
 ```
-ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14  # or iiwa7, med7, med14
+ros2 launch kuka_control hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14  # or iiwa7, med7, med14
 ```
 And then run the application `KinematicsControl.java` on the SmartPAD.  
 If you noticed strange noise coming from the actuators, lower the value of `clik_filter_alpha`. This and other parameters are set in the controller parameter file located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
@@ -60,25 +60,9 @@ In this figure, you can see how the robot behaves **without external disturbance
 ### Cartesian Impedance Control with Postural Task
 The same command can also be used for Cartesian impedance control
 ```
-ros2 launch lbr_bringup hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14  # or iiwa7, med7, med14
+ros2 launch kuka_control hardware.launch.py ctrl:=kuka_clik_controller model:=iiwa14  # or iiwa7, med7, med14
 ```
 And then run the application `CartesianImpedanceControl.java` on the SmartPAD.  
 ![benchmark_impedance](https://github.com/user-attachments/assets/5eb8ac43-4813-4ec3-9c62-d478dc7a2070)
 
 In this figure, you can see how the robot behaves **with external disturbances** while doing a sinusoidal trajectory (experiment from video in the README.md)
-
-## 🧭 Tracking a reference trajectory
-This controller takes a trajectory as input a `PoseStamped` message and tracks it.
-You need to publish a `PoseStamped` message on the `/lbr/target_frame` topic.  
-Some examples trajectories are already implemented [here](https://github.com/Hydran00/controller_evaluation) where tracking performances are also visualized as the plot showed.
-```
-git clone git@github.com:Hydran00/controller_evaluation.git
-cd controller_evaluation/
-```
-Make sure that the robot type is set to `"kuka"` in the `initialize.py` file. 
-Adjust the trajectory parameters in the `traj_sin.py` or `traj_lin.py` file. 
-Then run the trajectory publisher:
-```
-source /opt/ros/humble/setup.bash
-python3 traj_sin.py # traj_lin.py
-```
