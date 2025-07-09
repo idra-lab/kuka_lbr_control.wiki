@@ -3,9 +3,10 @@ Gazebo is able to simulate both **position** and **effort** control of robot arm
 For kinematics control (joint configuration control) the first control mode is used since our CLIK controller claims the position command interfaces, while for effort control you need to use the second that controls directly the joint torques. Refer to the Wiki [home page](https://github.com/idra-lab/kuka_lbr_control/wiki) for clarifications on the two modalities. 
 
 ## Setup
-### 📝 Patch lbr_stack
+Before proceeding follow the steps for [setting up the ros2 workspace](https://github.com/idra-lab/kuka_lbr_control/wiki/Kinematics-and-Proprietary-Impedance-Control#-ros2-workspace).
+### 📝 Patch lbr-stack
 To run the simulations, some files of the [lbr-stack](https://github.com/lbr-stack/lbr_fri_ros2_stack) must be edited to load our controller configuration file.  
-To do so, you need to update `lbr_stack/lbr_fri_ros2/lbr_description/gazebo/lbr_gazebo.xacro` changing the `parameters` tag of the gazebo control plugin to point to our yaml:
+To do so, you need to update `lbr-stack/lbr_fri_ros2/lbr_description/gazebo/lbr_gazebo.xacro` changing the `parameters` tag of the gazebo control plugin to point to our yaml:
 ```
 ...
 
