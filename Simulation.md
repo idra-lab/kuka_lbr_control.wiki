@@ -35,7 +35,7 @@ git checkout kuka-prop-ctrl
 ros2 launch kuka_control gazebo.launch.py ctrl:=kuka_clik_controller
 ```
 ## Torque controllers setup
-Due to the [reported issue](https://github.com/ros-controls/gz_ros2_control/issues/182), it is not currently possible to load multiple command interfaces in gazebo, therefore in the lbr-stack repo the torque control mode is disabled for simulation. Therefore, we need to disable position control and enable effort control. You can do it by editing `lbr-stack/lbr_fri_ros2/lbr_description/ros2_control/lbr_syste_interface.xacro` and replacing:
+Due to the [reported issue](https://github.com/ros-controls/gz_ros2_control/issues/182), it is not currently possible to load multiple command interfaces in gazebo, therefore in the lbr-stack repo the torque control mode is disabled for simulation. Thus, we need to disable position control and enable effort control. You can do it by editing `lbr-stack/lbr_fri_ros2/lbr_description/ros2_control/lbr_syste_interface.xacro` and replacing:
 ```
 <command_interface name="position">
     <param name="min">${min_position}</param>
