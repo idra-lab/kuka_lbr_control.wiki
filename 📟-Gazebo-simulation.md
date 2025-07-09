@@ -1,4 +1,3 @@
-## 📟 Gazebo simulation
 Gazebo is able to simulate both **position** and **effort** control of robot arms. Both modality can be simulated with our controllers.
 For kinematics control (joint configuration control) the first control mode is used since our CLIK controller claims the position command interfaces, while for effort control you need to use the second that controls directly the joint torques. Refer to the Wiki [home page](https://github.com/idra-lab/kuka_lbr_control/wiki) for clarifications on the two modalities. 
 
