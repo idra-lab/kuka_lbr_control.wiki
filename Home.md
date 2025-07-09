@@ -45,5 +45,5 @@ After synchronizing the project, you can calibrate the payload in `Load data` ->
 Once you correctly setup FRI and chose which one of the two control modes to use, you can continue to the installations guides:
 - [Install and run (Kinematics and KUKA Proprietary Impedance Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Kinematics-and-Proprietary-Impedance-Control)
 - [Install and run (Custom Torque Control)](https://github.com/idra-lab/kuka_lbr_control/wiki/Custom-Torque-Control)
-- [Gazebo Simulation](https://github.com/idra-lab/kuka_lbr_control/wiki/Simulation)
+- [Gazebo Simulation](https://github.com/idra-lab/kuka_lbr_control/wiki/%F0%9F%93%9F-Gazebo-simulation)
 - [Benchmarking](https://github.com/idra-lab/kuka_lbr_control/wiki/%F0%9F%93%8A-Benchmarking)
