@@ -13,7 +13,7 @@ Then run the trajectory publisher:
 source /opt/ros/humble/setup.bash
 python3 traj_sin.py # traj_lin.py
 ```
-## 📃 Automatic thread-safe logging
+## 📃 Automatic real-time safe logging
 You can enable the option `LOGGING` in the `CMakeLists.txt` by setting the flag to `ON` of the `kuka_clik_controller` to save multiple data in a `.mat` file. The automatic logging is performed by [Matlogger2](https://github.com/ADVRHumanoids/MatLogger2/releases) tool, therefore you need to install it before compiling the workspace. This will dump the log file when the controller dies or end.  
 The file is saved in `/tmp/controller_log.mat` location and can be visualized with `controller_log_analysis.py` of our repository `controller_evaluation`.
 ```
