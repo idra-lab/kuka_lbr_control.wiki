@@ -9,7 +9,7 @@ git clone --recursive git@github.com:idra-lab/kuka_lbr_control.git src
 ```
 Checkout the controller to the `kuka-prop-ctrl` branch
 ```
-cd src/controller
+cd src/controllers
 git checkout kuka-prop-ctrl
 ```
 Install ros2 dependencies
