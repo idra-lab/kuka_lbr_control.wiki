@@ -33,18 +33,6 @@ source install/setup.bash
 ## 📈 (Optional) Perform dynamics identification
 To better estimate the mass matrix which will be used in the Cartesian impedance control, it is suggested to perform the identifaction of the dynamics property of each link [1,2,3]. When we will be able to perform the identification, we will update the URDFs with correct values and add a guide.
 
-
-## 🚀 Run Controllers
-Before running controllers check that the lbr-stack is set to `torque` command mode:
-```
-...
-
-client_command_mode: torque
-
-...
-```
-in the `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_system_config.yaml`
-
 ### Gravity Compensation
 The gravity compensation can be run with
 ```
