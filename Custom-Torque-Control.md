@@ -57,7 +57,7 @@ Since the KUKA's joint impedance controller already accounts for the friction, C
 ### Cartesian Impedance Control with Postural Task
 The same command can also be used for Cartesian impedance control
 ```
-ros2 launch lbr_bringup hardware.launch.py ctrl:=cartesian_impedance_controller model:=iiwa14 # or iiwa7, med7, med14
+ros2 launch kuka_control hardware.launch.py ctrl:=cartesian_impedance_controller model:=iiwa14  # or iiwa7, med7, med14
 ```
 And then run the application `TorqueControl.java` on the SmartPAD.  
 In this case, we are sending a torque to the KUKA's `JointImpedanceControl` to reduce the Cartesian error. The damping term is computed via double diagonalization. [4]
@@ -65,7 +65,7 @@ In this case, we are sending a torque to the KUKA's `JointImpedanceControl` to r
 ### Joint Impedance Control
 The joint impedance control can be run with
 ```
-ros2 launch lbr_bringup hardware.launch.py ctrl:=joint_impedance_controller model:=iiwa14 # or iiwa7, med7, med14
+ros2 launch kuka_control hardware.launch.py ctrl:=joint_impedance_controller model:=iiwa14 # or iiwa7, med7, med14
 ```
 And then run the application `TorqueControl.java` on the SmartPAD.
 In this case, we are computing a torque which is proportional to the error between the desired configuration and the actual configuration.
