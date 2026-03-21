@@ -35,17 +35,6 @@ source install/setup.bash
 Different parameters like the desired null space configuration or maximum instant velocity are described [here](https://github.com/lucabeber/ros2_effort_controller/blob/kuka-prop-ctrl/README.md).  
 The configuration yaml file is located in `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_controllers.yaml`
 
-## 🚀 Run Controllers
-Before running controllers check that the lbr-stack is set to `position` command mode:
-```
-...
-
-client_command_mode: position
-
-...
-```
-in the `lbr-stack/lbr_fri_ros2_stack/lbr_description/ros2_control/lbr_system_config.yaml`
-
 ### Run Kinematics Control with Postural Task
 You can run simple kinematics control solved with CLIK using the following command:
 ```
